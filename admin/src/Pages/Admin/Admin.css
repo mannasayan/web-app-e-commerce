@@ -1,0 +1,16 @@
+.admin {
+  display: flex;
+  min-height: 100vh;
+}
+.admin-content {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+  padding-top: 80px; /* space for fixed navbar */
+}
+
+@media (max-width: 768px) {
+  .admin-content {
+    padding-top: 72px; /* smaller navbar height on mobile */
+  }
+}

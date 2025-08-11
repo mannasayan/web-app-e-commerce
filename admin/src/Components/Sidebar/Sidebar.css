@@ -1,0 +1,79 @@
+/* Sidebar container */
+.sidebar {
+  width: 240px;
+  background-color: #dde7f157;
+  color: #fff;
+  min-height: 100vh;
+  padding-top: 20px;
+  box-shadow: 2px 0 6px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease-in-out;
+}
+
+/* Sidebar items */
+.sidebar-item {
+  display: flex;
+  align-items: center;
+  padding: 12px 20px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+.sidebar-item-addproduct {
+  display: flex;
+  align-items: center;
+  padding: 12px 20px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+  margin-top: 50px;
+}
+.sidebar-item-addproduct:hover {
+  background-color: rgba(188, 202, 59, 0.527);
+}
+.sidebar-item:hover {
+  background-color: rgba(188, 202, 59, 0.527);
+}
+
+.sidebar-item img {
+  width: 22px;
+  height: 22px;
+  margin-right: 12px;
+}
+
+.sidebar-item p {
+  margin: 0;
+  font-size: 15px;
+}
+
+/* Toggle button */
+.sidebar-toggle {
+  display: none;
+  background: #2c3e50;
+  padding: 10px;
+  cursor: pointer;
+}
+
+.sidebar-toggle img {
+  width: 26px;
+  height: 26px;
+}
+
+/* Responsive for mobile */
+@media (max-width: 768px) {
+  /* Show toggle */
+  .sidebar-toggle {
+    display: block;
+  }
+
+  /* Sidebar full width on mobile */
+  .sidebar {
+    width: 100%;
+    min-height: auto;
+  }
+
+  .sidebar-item {
+    padding: 15px 25px;
+  }
+
+  .sidebar-item p {
+    font-size: 16px;
+  }
+}

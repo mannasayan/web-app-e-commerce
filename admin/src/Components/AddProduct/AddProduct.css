@@ -1,0 +1,114 @@
+/* AddProduct Responsive CSS */
+.add-product {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+  padding: 32px 32px 24px 32px;
+  max-width: 500px;
+  margin: 32px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.addproduct-itemfield {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.addproduct-itemfield label,
+.addproduct-itemfield p {
+  font-size: 16px;
+  font-weight: 500;
+  color: #222;
+}
+
+.addproduct-itemfield input,
+.add-product-selector {
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 15px;
+  outline: none;
+  transition: border 0.2s;
+}
+
+.addproduct-itemfield input:focus,
+.add-product-selector:focus {
+  border-color: #2c3e50;
+}
+
+.addproduct-price {
+  display: flex;
+  gap: 16px;
+}
+
+.addproduct-thumbnail-img {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+  border: 1px dashed #aaa;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #fafafa;
+  transition: box-shadow 0.2s;
+}
+
+.addproduct-thumbnail-img:hover {
+  box-shadow: 0 0 0 2px #2c3e5033;
+}
+
+.addproduct-button {
+  background: #2c3e50;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 12px 0;
+  font-size: 17px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.addproduct-button:hover {
+  background: #1a232b;
+}
+
+@media (max-width: 768px) {
+  .add-product {
+    padding: 20px 8px 16px 8px;
+    max-width: 98vw;
+    margin: 16px auto;
+  }
+  .addproduct-price {
+    flex-direction: column;
+    gap: 8px;
+  }
+}
+
+@media (max-width: 480px) {
+  .add-product {
+    padding: 10px 2vw 10px 2vw;
+    border-radius: 0;
+    box-shadow: none;
+    margin: 0;
+  }
+  .addproduct-itemfield label,
+  .addproduct-itemfield p {
+    font-size: 15px;
+  }
+  .addproduct-itemfield input,
+  .add-product-selector {
+    font-size: 14px;
+    padding: 8px 8px;
+  }
+  .addproduct-thumbnail-img {
+    width: 44px;
+    height: 44px;
+  }
+  .addproduct-button {
+    font-size: 15px;
+    padding: 10px 0;
+  }
+}
